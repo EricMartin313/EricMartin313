@@ -1,5 +1,11 @@
-## Hi there 👋
+# Eric Martin
 
+Computer Science graduate from UMBC with a background in Electrical & Computer Engineering.
+
+**Tech:** Python · Java · JavaScript · C/C++ · C# · SQL · React Native · Node.js  
+**Tools:** Git · Linux · MySQL
+
+[LinkedIn](https://linkedin.com/in/eric-martin-51796b1a9)
 <!--
 **EricMartin313/EricMartin313** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
